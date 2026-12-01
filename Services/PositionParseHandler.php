@@ -10,7 +10,7 @@
 
 namespace Pix\SortableBehaviorBundle\Services;
 
-use Doctrine\Common\Util\ClassUtils;
+use Pix\SortableBehaviorBundle\Util\ClassUtils;
 use Redking\ParseBundle\ObjectManager;
 use Symfony\Component\PropertyAccess\PropertyAccess;
 
